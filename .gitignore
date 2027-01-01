@@ -2,3 +2,19 @@
 *.bak
 .DS_Store
 __pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+*.swp
+*~
+# Local state, never part of the distributed shell
+alarms.json
+todos.json
+wallpaper.json
+launcher_history.json
+*.sqlite*
+*.db
+*.pem
+*.key
